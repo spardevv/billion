@@ -10,70 +10,74 @@
   --font-heading: "Playfair Display", Georgia, serif;
   --font-body: "Playfair Display", Georgia, serif;
 
-  /* ── Cores (light) ── */
-  --color-background: hsl(40 20% 97%);
-  --color-foreground: hsl(137 27% 15%);
+  /* ── Primary scale ── */
+  --color-primary-300: #6aab80;
+  --color-primary-500: #3d6b4a;
+  --color-primary: #2b4a34;
+  --color-primary-700: #021107;
+  --color-primary-foreground: #f5f0e8;
 
-  --color-card: hsl(40 20% 95%);
-  --color-card-foreground: hsl(137 27% 15%);
+  /* ── Light mode ── */
+  --color-background: #f7f5f0;
+  --color-foreground: #1a2e20;
 
-  --color-popover: hsl(40 20% 97%);
-  --color-popover-foreground: hsl(137 27% 15%);
+  --color-card: #f3f0ea;
+  --color-card-foreground: #1a2e20;
 
-  --color-primary: hsl(137 27% 23%);
-  --color-primary-foreground: hsl(40 30% 95%);
+  --color-popover: #f7f5f0;
+  --color-popover-foreground: #1a2e20;
 
-  --color-secondary: hsl(40 20% 92%);
-  --color-secondary-foreground: hsl(137 27% 20%);
+  --color-secondary: #e8e3d8;
+  --color-secondary-foreground: #243328;
 
-  --color-muted: hsl(40 15% 93%);
-  --color-muted-foreground: hsl(137 10% 45%);
+  --color-muted: #ede9e0;
+  --color-muted-foreground: #5a7a62;
 
-  --color-accent: hsl(45 40% 70%);
-  --color-accent-foreground: hsl(137 27% 15%);
+  --color-accent: #c9a96e;
+  --color-accent-foreground: #1a2e20;
 
-  --color-destructive: hsl(0 84.2% 60.2%);
-  --color-destructive-foreground: hsl(210 40% 98%);
+  --color-destructive: #e05252;
+  --color-destructive-foreground: #f0f5fc;
 
-  --color-border: hsl(40 15% 88%);
-  --color-input: hsl(40 15% 88%);
-  --color-ring: hsl(137 27% 23%);
+  --color-border: #d9d3c5;
+  --color-input: #d9d3c5;
+  --color-ring: #2b4a34;
 
-  --color-gold: hsl(42 50% 65%);
-  --color-gold-foreground: hsl(137 27% 15%);
+  --color-gold: #c9a96e;
+  --color-gold-foreground: #1a2e20;
 
   --radius: 1rem;
 }
 
-/* ── Dark mode via classe .dark ── */
+/* ── Dark mode ── */
 .dark {
-  --color-background: hsl(137 27% 8%);
-  --color-foreground: hsl(40 20% 95%);
+  --color-primary: #3d6b4a;
+  --color-primary-foreground: #f5f0e8;
 
-  --color-card: hsl(137 27% 12%);
-  --color-card-foreground: hsl(40 20% 95%);
+  --color-background: #0f1f13;
+  --color-foreground: #f0ede5;
 
-  --color-popover: hsl(137 27% 8%);
-  --color-popover-foreground: hsl(40 20% 95%);
+  --color-card: #162118;
+  --color-card-foreground: #f0ede5;
 
-  --color-primary: hsl(40 30% 90%);
-  --color-primary-foreground: hsl(137 27% 15%);
+  --color-popover: #0f1f13;
+  --color-popover-foreground: #f0ede5;
 
-  --color-secondary: hsl(137 20% 18%);
-  --color-secondary-foreground: hsl(40 20% 95%);
+  --color-secondary: #1e3322;
+  --color-secondary-foreground: #f0ede5;
 
-  --color-muted: hsl(137 15% 18%);
-  --color-muted-foreground: hsl(40 10% 65%);
+  --color-muted: #192b1c;
+  --color-muted-foreground: #8aad92;
 
-  --color-accent: hsl(45 40% 70%);
-  --color-accent-foreground: hsl(137 27% 10%);
+  --color-accent: #c9a96e;
+  --color-accent-foreground: #0f1f13;
 
-  --color-destructive: hsl(0 62.8% 30.6%);
-  --color-destructive-foreground: hsl(210 40% 98%);
+  --color-destructive: #7a1f1f;
+  --color-destructive-foreground: #f0f5fc;
 
-  --color-border: hsl(137 15% 20%);
-  --color-input: hsl(137 15% 20%);
-  --color-ring: hsl(40 30% 90%);
+  --color-border: #243328;
+  --color-input: #243328;
+  --color-ring: #f5f0e8;
 }
 
 @layer base {
@@ -101,7 +105,6 @@
     font-family: var(--font-heading);
   }
 
-  /* Scrollbar */
   ::-webkit-scrollbar {
     width: 6px;
   }

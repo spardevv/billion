@@ -2,7 +2,7 @@ import { useEffect, useRef } from "react"
 import { Button } from "../ui/button"
 import { FaWhatsapp } from "react-icons/fa"
 
-const WHATSAPP_NUMBER = "5565981117304" // Replace with actual number
+const WHATSAPP_NUMBER = "5519991653105" // Replace with actual number
 const WHATSAPP_URL = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
   "Olá! Gostaria de saber mais sobre os serviços da Billion."
 )}`
