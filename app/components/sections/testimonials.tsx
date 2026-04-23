@@ -6,7 +6,7 @@ import anaImg from "../../assets/anaclara.jpg"
 const testimonials = [
   {
     quote:
-      "A Strategos transformou completamente nossa abordagem de marketing. Os resultados superaram todas as expectativas.",
+      "A Billion transformou completamente nossa abordagem de marketing. Os resultados superaram todas as expectativas.",
     author: "Maria Helena",
     role: "CEO, Construtora Horizonte",
     image: mariaImg,
